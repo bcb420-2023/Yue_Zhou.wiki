@@ -1,17 +1,19 @@
 # Data Selection
 * The following code is used in step 1 to choose my GEO dataset from GEOmetadb
 
-`library(GEOquery)
+```
+library(GEOquery)
 library(knitr)
 gds<-getGEO("GSE217567",GSEMatrix=FALSE)
 #kable(data.frame(head(GEOquery::Meta(gds))), format = "html")
 sfiles = getGEOSuppFiles('GSE217567')
 fnames = rownames(sfiles)
 smo_exp = read.delim(fnames[1],header=TRUE,check.names = FALSE)
-summary(smo_exp)`
+summary(smo_exp)
+```
 * The results are listed below:
-
-`      Gene              Vector-1         Vector-2         Vector-3       
+```
+      Gene              Vector-1         Vector-2         Vector-3       
   Length:25067       Min.   :     0   Min.   :     0   Min.   :     0.0  
   Class :character   1st Qu.:     0   1st Qu.:     0   1st Qu.:     0.0  
   Mode  :character   Median :    15   Median :    14   Median :    14.0  
@@ -24,4 +26,5 @@ summary(smo_exp)`
   Median :    16   Median :    18   Median :    18  
   Mean   :  1376   Mean   :  1409   Mean   :  1548  
   3rd Qu.:  1021   3rd Qu.:  1068   3rd Qu.:  1112  
-  Max.   :477710   Max.   :503742   Max.   :598134`
+  Max.   :477710   Max.   :503742   Max.   :598134
+```
