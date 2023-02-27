@@ -1,10 +1,10 @@
 # Objective
 The Purpose of this journal is to explore and record a gene annotation source, and I chose [OMIM](https://www.omim.org/).
 # Time Management
-Date Started: 2023-02-27
-Data Completed: 2023-02-27
-Estimated Time: 1 hours
-Actual Time: 1 hours
+Date Started: 2023-02-27  
+Data Completed: 2023-02-27  
+Estimated Time: 1 hours  
+Actual Time: 1 hours  
 # Results
 ### What sort of data is it? What sort of information does it offer us?
 
