@@ -9,17 +9,17 @@ fnames = rownames(sfiles)
 smo_exp = read.delim(fnames[1],header=TRUE,check.names = FALSE)
 summary(smo_exp)`
 * The results are listed below:
-`##      Gene              Vector-1         Vector-2         Vector-3       
-##  Length:25067       Min.   :     0   Min.   :     0   Min.   :     0.0  
-##  Class :character   1st Qu.:     0   1st Qu.:     0   1st Qu.:     0.0  
-##  Mode  :character   Median :    15   Median :    14   Median :    14.0  
-##                     Mean   :  1261   Mean   :  1275   Mean   :  1215.3  
-##                     3rd Qu.:   922   3rd Qu.:   938   3rd Qu.:   883.5  
-##                     Max.   :454998   Max.   :517500   Max.   :462866.0  
-##     CEP120-1         CEP120-2         CEP120-3     
-##  Min.   :     0   Min.   :     0   Min.   :     0  
-##  1st Qu.:     0   1st Qu.:     0   1st Qu.:     0  
-##  Median :    16   Median :    18   Median :    18  
-##  Mean   :  1376   Mean   :  1409   Mean   :  1548  
-##  3rd Qu.:  1021   3rd Qu.:  1068   3rd Qu.:  1112  
-##  Max.   :477710   Max.   :503742   Max.   :598134`
+`      Gene              Vector-1         Vector-2         Vector-3       
+  Length:25067       Min.   :     0   Min.   :     0   Min.   :     0.0  
+  Class :character   1st Qu.:     0   1st Qu.:     0   1st Qu.:     0.0  
+  Mode  :character   Median :    15   Median :    14   Median :    14.0  
+                     Mean   :  1261   Mean   :  1275   Mean   :  1215.3  
+                     3rd Qu.:   922   3rd Qu.:   938   3rd Qu.:   883.5  
+                     Max.   :454998   Max.   :517500   Max.   :462866.0  
+     CEP120-1         CEP120-2         CEP120-3     
+  Min.   :     0   Min.   :     0   Min.   :     0  
+  1st Qu.:     0   1st Qu.:     0   1st Qu.:     0  
+  Median :    16   Median :    18   Median :    18  
+  Mean   :  1376   Mean   :  1409   Mean   :  1548  
+  3rd Qu.:  1021   3rd Qu.:  1068   3rd Qu.:  1112  
+  Max.   :477710   Max.   :503742   Max.   :598134`
