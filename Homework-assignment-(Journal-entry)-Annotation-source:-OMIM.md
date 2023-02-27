@@ -1,7 +1,7 @@
 # Goal
 The Purpose of this journal is to explore and record a gene annotation source, and I chose [OMIM](https://www.omim.org/).
 # Results
-* What sort of data is it? What sort of information does it offer us?
+## What sort of data is it? What sort of information does it offer us?
 
 Online Mendelian Inheritance in Man (OMIM®) is a continuously updated catalog of human genes and genetic disorders and traits, with particular focus on the molecular relationship between genetic variation and phenotypic expression. OMIM is a continuation of Dr. Victor A. McKusick's Mendelian Inheritance in Man, which was published through 12 editions, the last in 1998. OMIM is based on the peer-reviewed biomedical literature, and criteria for inclusion of papers continue to evolve. In general, priority for inclusion is given to papers that provide significant insight into the gene-phenotype relationship, expand our understanding of human biology, or contribute to the characterization of a disorder. Information in each OMIM entry is cited, and the full reference is provided. OMIM is biocurated at the McKusick-Nathans Institute of Genetic Medicine, The Johns Hopkins University School of Medicine.
 * When and where was it published? Was it published?
@@ -21,4 +21,5 @@ https://www.omim.org/downloads
 OMIM does not have a specific download format, as it is more suitable for online search. For example, if you search for a gene, it will list the relationship between the gene and the phenotype, the corresponding clinical information (e.g., information on disease, medication, etc.), and it will also link to proteins, clinical trials, related literature, interaction networks, etc., related to that disease or gene. It is more suitable for those who have obtained certain results through bioinformatics analysis, and then use OMIM database to search for the corresponding functions.
 
 * What identifiers are associated with these annotations?
+
 MIM Number, Entrez Gene ID(NCBI), Approved Gene Symbol(HGNC), Ensembl Gene ID(Ensembl).
