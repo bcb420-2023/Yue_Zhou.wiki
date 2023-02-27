@@ -1,5 +1,10 @@
-# Goal
+# Objective
 The Purpose of this journal is to explore and record a gene annotation source, and I chose [OMIM](https://www.omim.org/).
+# Time Management
+Date Started: 2023-02-27
+Data Completed: 2023-02-27
+Estimated Time: 1 hours
+Actual Time: 1 hours
 # Results
 ### What sort of data is it? What sort of information does it offer us?
 
@@ -23,3 +28,9 @@ OMIM does not have a specific download format, as it is more suitable for online
 ### What identifiers are associated with these annotations?
 
 MIM Number, Entrez Gene ID(NCBI), Approved Gene Symbol(HGNC), Ensembl Gene ID(Ensembl).
+
+# References
+*  Amberger JS, Bocchini CA, Scott AF, Hamosh A. OMIM.org: leveraging knowledge across phenotype-gene relationships. Nucleic Acids Res. 2019 Jan 8;47(D1):D1038-D1043. doi: [10.1093/nar/gky1151](https://doi.org/10.1093/nar/gky1151). PMID: [30445645](https://pubmed.ncbi.nlm.nih.gov/30445645/). [(View PDF)](https://www.omim.org/static/omim/pdf/Amberger_at_al_2019_Nucl_Acids_Res.pdf)
+
+*  Amberger JS, Bocchini CA, Schiettecatte FJM, Scott AF, Hamosh A. OMIM.org: Online Mendelian Inheritance in Man (OMIM®), an online catalog of human genes and genetic disorders. Nucleic Acids Res. 2015 Jan;43(Database issue):D789-98. doi: [10.1093/nar/gku1205](https://doi.org/10.1093/nar/gku1205). PMID: [25428349](https://pubmed.ncbi.nlm.nih.gov/25428349/). [(View PDF)](https://www.omim.org/static/omim/pdf/Amberger_at_al_2015_Nucl_Acids_Res.pdf)
+### Is this annotation set updated regularly or is it a static source?
