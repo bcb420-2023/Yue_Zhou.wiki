@@ -28,3 +28,11 @@ summary(smo_exp)
 ##  3rd Qu.:  1021   3rd Qu.:  1068   3rd Qu.:  1112  
 ##  Max.   :477710   Max.   :503742   Max.   :598134
 ```
+* There are 6 samples in this data set. The first column represents the Gene symbol. My data has been mapped to HUGO Symbol. So I needn't to do this step."Vector1-3" represent control and "CEP1201-3" represent case.
+
+# Data Accessing, Cleaning, Mapping, and the Normalization
+* See the R notebook: [assignment 1 html](https://github.com/bcb420-2023/Yue_Zhou/blob/main/assignment1.html)
+
+# Conclusion and Outlook
+* The quality of the data very much affects the subsequent analysis. For differential gene analysis, it is very important to filter low-expressed genes.
+* The raw count can only represent the raw level of gene expression, and normalization is necessary to remove batch effects and experimental errors between samples.
