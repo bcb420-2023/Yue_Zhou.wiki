@@ -1,5 +1,6 @@
 # Data Selection
 * The following code is used in step 1 to choose my GEO dataset from GEOmetadb
+
 `library(GEOquery)
 library(knitr)
 gds<-getGEO("GSE217567",GSEMatrix=FALSE)
@@ -9,6 +10,7 @@ fnames = rownames(sfiles)
 smo_exp = read.delim(fnames[1],header=TRUE,check.names = FALSE)
 summary(smo_exp)`
 * The results are listed below:
+
 `      Gene              Vector-1         Vector-2         Vector-3       
   Length:25067       Min.   :     0   Min.   :     0   Min.   :     0.0  
   Class :character   1st Qu.:     0   1st Qu.:     0   1st Qu.:     0.0  
