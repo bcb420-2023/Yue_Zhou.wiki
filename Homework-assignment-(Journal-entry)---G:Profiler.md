@@ -1,12 +1,15 @@
 # Objective
-The Purpose of this journal is to explore and record a gene annotation source, and I chose [OMIM](https://www.omim.org/).
+The Purpose of this journal is to learn about the .
 # Time Management
-Date Started: 2023-02-27  
-Data Completed: 2023-02-27  
-Estimated Time: 1 hours  
-Actual Time: 1 hours  
+Date Started: 2023-03-03  
+Data Completed: 2023-03-03  
+Estimated Time: 2 hours  
+Actual Time: 2 hours  
 # Results
 ### What is the top term returned in each data source?
+* GO biologoical process: immune system process  
+* Reactome: Immune system  
+* Wiki pathways: TYROBP causal network in microglia
 ### How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
 ### How many genes from our query are found in the above genesets?
 ## Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
