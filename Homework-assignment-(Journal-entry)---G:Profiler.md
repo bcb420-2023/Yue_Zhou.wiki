@@ -19,5 +19,10 @@ Actual Time: 2 hours
 * Reactome: 330
 * Wiki pathways: 289
 ### Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+Yes. The top term returned in GO and Reactome has changed.
+* GO biologoical process: antigen processing and presentation    
+* Reactome: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell  
 ### Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+It represent C1 subtype.
 ### Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+No, it is not annotated in any of the pathways returned by g:profiler for our query.
