@@ -9,5 +9,5 @@ Time took: 24h
 2. Differential expression genes analysis.  
 3. Geneset enrichment analysis.  
 # Details
-* R notebook: [A2_ZhouYue.Rmd](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
-* R html: [A2_ZhouYue.html](https://github.com/bcb420-2023/Tianyan_Zhou/wiki/Assignment--1:-data-selection-and-initial-processing)
+* R notebook: [A2_ZhouYue.Rmd](https://github.com/bcb420-2023/Yue_Zhou/blob/main/A2_ZhouYue/A2_ZhouYue.Rmd)
+* R html: [A2_ZhouYue.html](https://github.com/bcb420-2023/Yue_Zhou/blob/main/A2_ZhouYue/A2_ZhouYue.html)
