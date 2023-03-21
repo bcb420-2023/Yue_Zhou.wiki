@@ -5,3 +5,4 @@ Welcome to the Yue_Zhou wiki!
 3. [Homework-assignment-(Journal-entry)-Annotation-source](https://github.com/bcb420-2023/Yue_Zhou/wiki/Homework-assignment-(Journal-entry)-Annotation-source:-OMIM)
 4. [Homework-assignment-(Journal-entry)---G:Profiler](https://github.com/bcb420-2023/Yue_Zhou/wiki/Homework-assignment-(Journal-entry)---G:Profiler)
 5. [Assignment 2: GSEA-Analysis](https://github.com/bcb420-2023/Yue_Zhou/wiki/Assignment-2:-GSEA-Analysis)
+6. [Homework-assignment-(Journal-entry)---GSEA](https://github.com/bcb420-2023/Yue_Zhou/wiki/6.-Homework-assignment-(Journal-entry)---GSEA)
