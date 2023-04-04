@@ -6,3 +6,4 @@ Welcome to the Yue_Zhou wiki!
 4. [Homework-assignment-(Journal-entry)---G:Profiler](https://github.com/bcb420-2023/Yue_Zhou/wiki/Homework-assignment-(Journal-entry)---G:Profiler)
 5. [Assignment 2: GSEA-Analysis](https://github.com/bcb420-2023/Yue_Zhou/wiki/Assignment-2:-GSEA-Analysis)
 6. [Homework-assignment-(Journal-entry)---GSEA](https://github.com/bcb420-2023/Yue_Zhou/wiki/6.-Homework-assignment-(Journal-entry)---GSEA)
+7. [Assignment 3: Data-set-Pathway-and-Network-Analysis](https://github.com/bcb420-2023/Yue_Zhou/wiki/Assignment-3:-Data-set-Pathway-and-Network-Analysis)
